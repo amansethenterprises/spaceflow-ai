@@ -1,0 +1,6 @@
+{
+  "name": "SpaceFlow AI",
+  "description": "Premium AI-powered interior design and virtual staging platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
